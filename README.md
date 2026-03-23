@@ -9,5 +9,7 @@ As the team evolved, the people in charge of dealing with all the excel work had
 By connecting to an MS Access database and simply making choices in a simple GUI, the sales analysis could be generated in a few clicks and 
 comparatively little time. 
 
+The project also lets the user import CSV files with data to update the database.
+
 ## Is this a completed project? 
 No, the project was in use for a while - but the end point was supposed to implement even more statistics to analyze when time and excel knowledge was no longer a concern. Before we reached that point, I started to pursue programming by going back to school. 
