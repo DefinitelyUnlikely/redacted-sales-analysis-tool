@@ -12,4 +12,4 @@ comparatively little time.
 The project also lets the user import CSV files with data to update the database.
 
 ## Is this a completed project? 
-No, the project was in use for a while - but the end point was supposed to implement even more statistics to analyze when time and excel knowledge was no longer a concern. Before we reached that point, I started to pursue programming by going back to school. 
+I'd call this a 1.0 version of the project, with the basic functionality I needed at the time. But I had plans to improve upon it further with more features and linear regressions of the data to help pinpoint what variable had the most impact on sales. But before I had time to do that, I had quit my job and started an education with the goal to pursue programming as a career. 
